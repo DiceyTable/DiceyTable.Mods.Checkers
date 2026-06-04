@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "id": "local.checkers.classic-wood",
+  "name": "Classic Checkers",
+  "version": "1.0.0",
+  "type": "game-pack",
+  "entry": {
+    "setup": "setup.json"
+  },
+  "assets": ["setup.json"],
+  "compatibility": {
+    "engine": ">=0.1 <1.0"
+  },
+  "capabilities": {
+    "version": "1",
+    "allowed": ["log"]
+  },
+  "license": "CC0-1.0",
+  "tags": ["checkers", "board", "strategy"]
+}

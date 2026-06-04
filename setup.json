@@ -1,0 +1,64 @@
+{
+  "objects": [
+    {
+      "kind": "board",
+      "label": "Checkers Board",
+      "position": { "x": 0, "y": 0.03, "z": 0 },
+      "rotation": { "x": 0, "y": 0, "z": 0 },
+      "scale": { "x": 1.5, "y": 0.02, "z": 1.5 },
+      "color": "#8b5a2b",
+      "locked": true,
+      "metadata": {
+        "boardImageUrl": "/mods/checkers/board.png",
+        "boardStyle": "checkers-wood",
+        "snapCaptureRadius": 0.18,
+        "snapGrid": {
+          "cols": 8,
+          "rows": 8,
+          "insetX": 0.12,
+          "insetZ": 0.12
+        },
+        "snapPoints": [
+          { "x": -0.56190, "z": -0.56190 }, { "x": -0.24013, "z": -0.56190 }, { "x": 0.08164, "z": -0.56190 }, { "x": 0.40341, "z": -0.56190 },
+          { "x": -0.40102, "z": -0.40102 }, { "x": -0.07925, "z": -0.40102 }, { "x": 0.24252, "z": -0.40102 }, { "x": 0.56429, "z": -0.40102 },
+          { "x": -0.56190, "z": -0.24013 }, { "x": -0.24013, "z": -0.24013 }, { "x": 0.08164, "z": -0.24013 }, { "x": 0.40341, "z": -0.24013 },
+          { "x": -0.40102, "z": -0.07925 }, { "x": -0.07925, "z": -0.07925 }, { "x": 0.24252, "z": -0.07925 }, { "x": 0.56429, "z": -0.07925 },
+          { "x": -0.56190, "z": 0.08164 }, { "x": -0.24013, "z": 0.08164 }, { "x": 0.08164, "z": 0.08164 }, { "x": 0.40341, "z": 0.08164 },
+          { "x": -0.40102, "z": 0.24252 }, { "x": -0.07925, "z": 0.24252 }, { "x": 0.24252, "z": 0.24252 }, { "x": 0.56429, "z": 0.24252 },
+          { "x": -0.56190, "z": 0.40341 }, { "x": -0.24013, "z": 0.40341 }, { "x": 0.08164, "z": 0.40341 }, { "x": 0.40341, "z": 0.40341 },
+          { "x": -0.40102, "z": 0.56429 }, { "x": -0.07925, "z": 0.56429 }, { "x": 0.24252, "z": 0.56429 }, { "x": 0.56429, "z": 0.56429 }
+        ]
+      }
+    },
+
+    { "kind": "token", "label": "Black 1", "position": { "x": -0.56190, "y": 0.06, "z": -0.56190 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#1a1a1a", "metadata": { "side": "black", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "Black 2", "position": { "x": -0.24013, "y": 0.06, "z": -0.56190 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#1a1a1a", "metadata": { "side": "black", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "Black 3", "position": { "x": 0.08164, "y": 0.06, "z": -0.56190 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#1a1a1a", "metadata": { "side": "black", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "Black 4", "position": { "x": 0.40341, "y": 0.06, "z": -0.56190 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#1a1a1a", "metadata": { "side": "black", "piece": "checker", "tokenShape": "cylinder" } },
+
+    { "kind": "token", "label": "Black 5", "position": { "x": -0.40102, "y": 0.06, "z": -0.40102 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#1a1a1a", "metadata": { "side": "black", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "Black 6", "position": { "x": -0.07925, "y": 0.06, "z": -0.40102 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#1a1a1a", "metadata": { "side": "black", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "Black 7", "position": { "x": 0.24252, "y": 0.06, "z": -0.40102 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#1a1a1a", "metadata": { "side": "black", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "Black 8", "position": { "x": 0.56429, "y": 0.06, "z": -0.40102 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#1a1a1a", "metadata": { "side": "black", "piece": "checker", "tokenShape": "cylinder" } },
+
+    { "kind": "token", "label": "Black 9", "position": { "x": -0.56190, "y": 0.06, "z": -0.24013 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#1a1a1a", "metadata": { "side": "black", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "Black 10", "position": { "x": -0.24013, "y": 0.06, "z": -0.24013 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#1a1a1a", "metadata": { "side": "black", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "Black 11", "position": { "x": 0.08164, "y": 0.06, "z": -0.24013 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#1a1a1a", "metadata": { "side": "black", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "Black 12", "position": { "x": 0.40341, "y": 0.06, "z": -0.24013 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#1a1a1a", "metadata": { "side": "black", "piece": "checker", "tokenShape": "cylinder" } },
+
+    { "kind": "token", "label": "White 1", "position": { "x": -0.40102, "y": 0.06, "z": 0.24013 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#f4f4f4", "metadata": { "side": "white", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "White 2", "position": { "x": -0.07925, "y": 0.06, "z": 0.24013 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#f4f4f4", "metadata": { "side": "white", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "White 3", "position": { "x": 0.24252, "y": 0.06, "z": 0.24013 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#f4f4f4", "metadata": { "side": "white", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "White 4", "position": { "x": 0.56429, "y": 0.06, "z": 0.24013 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#f4f4f4", "metadata": { "side": "white", "piece": "checker", "tokenShape": "cylinder" } },
+
+    { "kind": "token", "label": "White 5", "position": { "x": -0.56190, "y": 0.06, "z": 0.40341 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#f4f4f4", "metadata": { "side": "white", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "White 6", "position": { "x": -0.24013, "y": 0.06, "z": 0.40341 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#f4f4f4", "metadata": { "side": "white", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "White 7", "position": { "x": 0.08164, "y": 0.06, "z": 0.40341 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#f4f4f4", "metadata": { "side": "white", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "White 8", "position": { "x": 0.40341, "y": 0.06, "z": 0.40341 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#f4f4f4", "metadata": { "side": "white", "piece": "checker", "tokenShape": "cylinder" } },
+
+    { "kind": "token", "label": "White 9", "position": { "x": -0.40102, "y": 0.06, "z": 0.56429 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#f4f4f4", "metadata": { "side": "white", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "White 10", "position": { "x": -0.07925, "y": 0.06, "z": 0.56429 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#f4f4f4", "metadata": { "side": "white", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "White 11", "position": { "x": 0.24252, "y": 0.06, "z": 0.56429 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#f4f4f4", "metadata": { "side": "white", "piece": "checker", "tokenShape": "cylinder" } },
+    { "kind": "token", "label": "White 12", "position": { "x": 0.56429, "y": 0.06, "z": 0.56429 }, "scale": { "x": 0.11, "y": 0.04, "z": 0.11 }, "color": "#f4f4f4", "metadata": { "side": "white", "piece": "checker", "tokenShape": "cylinder" } }
+  ]
+}
